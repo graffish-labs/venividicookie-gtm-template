@@ -4,7 +4,7 @@ versions:
   # Latest version first. `sha` is the commit in the public repository
   # (github.com/graffish-labs/venividicookie-gtm-template) that holds this template.tpl.
   # bin/export-public-repo.sh writes it after the first commit there.
-  - sha: 0000000000000000000000000000000000000000
+  - sha: a0718b66a7b8747c1c9138470a49630d7e917b1b
     changeNotes: Square thumbnail, so the icon is not cropped in the tag picker. The tag now says that the denied defaults are fixed.
   - sha: 7dd295a7fcb4580bd24f0be3b667e8b083405549
     changeNotes: Initial release.
