@@ -1,6 +1,8 @@
 # VeniVidiCookie Consent Banner for Google Tag Manager
 
-A Google Tag Manager Community Template (web container) for [VeniVidiCookie](https://venividicookie.com), the EU cookie-consent platform for agencies. It sets Google Consent Mode defaults to denied (basic mode), optionally re-applies a returning visitor's stored choice, and loads the site's consent banner from `cdn.venividicookie.com`.
+A Google Tag Manager Community Template (web container) for [VeniVidiCookie](https://venividicookie.com), the EU cookie-consent platform for agencies. It sets every Google Consent Mode default to denied (basic mode), optionally re-applies a returning visitor's stored choice, and loads the site's consent banner from `cdn.venividicookie.com`.
+
+The denied defaults are fixed: there is no field to change them, because in the EU nothing optional may run before the visitor chooses. Only `security_storage` starts granted. The banner grants each type after the visitor's choice.
 
 ## Setup
 
